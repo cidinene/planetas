@@ -1,0 +1,159 @@
+.full-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.8)),
+    url('/images/fondo.png') no-repeat center center;
+  background-size: cover;
+  z-index: -1;
+}
+
+.auth-page-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.battle-card {
+  background: rgba(13, 20, 28, 0.9) !important;
+  border: 1px solid rgba(0, 242, 255, 0.3);
+  color: #e0e0e0 !important;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+  max-width: 400px;
+  width: 90%;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.battle-card.cyan-glow {
+  border-left: 5px solid #00f2ff;
+}
+
+.battle-card.orange-glow {
+  border: 2px solid #ff6b00;
+  box-shadow: 0 0 20px rgba(255, 107, 0, 0.4);
+}
+
+.battle-card h2 {
+  color: #00f2ff;
+  letter-spacing: 2px;
+  font-weight: bold;
+  margin: 0 0 20px 0;
+}
+
+.battle-card.orange-glow h2 {
+  color: #ff6b00;
+}
+
+.battle-card p {
+  color: rgba(255, 255, 255, 0.7);
+  font-style: italic;
+  margin: 0 0 20px 0;
+}
+
+.battle-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.form-field {
+  width: 100%;
+}
+
+.form-field label {
+  display: block;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+.form-field input {
+  width: 100%;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(0, 242, 255, 0.3);
+  border-radius: 4px;
+  color: white;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.form-field input:focus {
+  outline: none;
+  border-color: #00f2ff;
+  box-shadow: 0 0 10px rgba(0, 242, 255, 0.2);
+}
+
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper input {
+  padding-right: 40px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.6);
+  cursor: pointer;
+  padding: 5px;
+  font-size: 1.2rem;
+}
+
+.password-toggle:hover {
+  color: #00f2ff;
+}
+
+.btn-orange {
+  background-color: #ff6b00;
+  color: #fff;
+  font-weight: bold;
+  padding: 25px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.btn-orange:hover:not(:disabled) {
+  background-color: #ff8533;
+  box-shadow: 0 0 15px rgba(255, 107, 0, 0.5);
+}
+
+.btn-orange:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.auth-footer {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.auth-footer a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.link-orange {
+  color: #ff6b00;
+}
+
+.link-cyan {
+  color: #00f2ff;
+}

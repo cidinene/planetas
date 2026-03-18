@@ -1,0 +1,33 @@
+.btn-cyan,
+.btn-orange {
+  display: block;
+  text-align: center;
+  padding: 25px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1rem;
+}
+
+.btn-cyan {
+  background-color: #00f2ff;
+  color: #000;
+}
+
+.btn-cyan:hover {
+  background-color: #33f5ff;
+  box-shadow: 0 0 20px rgba(0, 242, 255, 0.5);
+}
+
+.btn-orange {
+  background-color: #ff6b00;
+  color: #fff;
+}
+
+.btn-orange:hover {
+  background-color: #ff8533;
+  box-shadow: 0 0 20px rgba(255, 107, 0, 0.5);
+}

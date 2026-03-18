@@ -1,0 +1,78 @@
+.players-list {
+  margin: 20px 0;
+}
+
+.players-list h3 {
+  text-transform: uppercase;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.players-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.player-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.player-name {
+  color: white;
+  font-family: monospace;
+  font-size: 1.1rem;
+}
+
+.player-status {
+  font-size: 1.2rem;
+}
+
+.cyan-text {
+  color: #00f2ff;
+}
+
+.orange-text {
+  color: #ff6b00;
+}
+
+.btn-cyan,
+.btn-orange {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 25px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-cyan {
+  background-color: #00f2ff;
+  color: #000;
+}
+
+.btn-cyan:hover {
+  background-color: #33f5ff;
+  box-shadow: 0 0 20px rgba(0, 242, 255, 0.5);
+}
+
+.btn-orange {
+  background-color: #ff6b00;
+  color: #fff;
+}
+
+.btn-orange:hover {
+  background-color: #ff8533;
+  box-shadow: 0 0 20px rgba(255, 107, 0, 0.5);
+}
